@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-  <title>Henry Shin (신태욱) 🌟 Digital Twin & Robotics Portfolio</title>
-  <meta name="description" content="Henry Shin — Industrial Digital Twin & Robotics Simulation Engineer | Physical AI 강사 · 패스트캠퍼스 NVIDIA Omniverse 디지털 트윈 강좌 진행 중">
-  <meta name="theme-color" content="#FFFDF0">
+  <title>Henry Shin (신태욱) · Robotics Simulation & Digital Twin</title>
+  <meta name="description" content="Henry Shin — Industrial Digital Twin & Robotics Simulation Engineer | Isaac Sim · Omniverse 로봇 디지털 트윈, 강화학습·VLA Sim-to-Real, 팀스파르타·패스트캠퍼스 Physical AI 강사">
+  <meta name="theme-color" content="#06090f">
   <link rel="canonical" href="https://henry2craftman.github.io/myPortfolios/">
   <link rel="icon" href="https://github.com/henry2craftman.png?size=64" type="image/png">
   <link rel="apple-touch-icon" href="https://github.com/henry2craftman.png?size=180">
   <!-- Open Graph / Twitter -->
   <meta property="og:type" content="profile">
   <meta property="og:title" content="Henry Shin (신태욱) · Physical AI & Robotics Simulation">
-  <meta property="og:description" content="산업 디지털 트윈 · 로봇 시뮬레이션 · 강화학습 Sim-to-Real. 패스트캠퍼스 Physical AI 디지털 트윈 강좌 진행 중.">
+  <meta property="og:description" content="산업 디지털 트윈 · 로봇 시뮬레이션 · 강화학습·VLA Sim-to-Real. 팀스파르타 Physical AI 트랙, 패스트캠퍼스 Omniverse 디지털 트윈 강좌.">
   <meta property="og:url" content="https://henry2craftman.github.io/myPortfolios/">
   <meta property="og:image" content="https://github.com/henry2craftman.png?size=400">
   <meta name="twitter:card" content="summary">
@@ -28,7 +28,8 @@
   <!-- Google Fonts & Lucide Icons -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Gaegu:wght@400;700&family=Pretendard:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
   <script src="https://unpkg.com/lucide@latest"></script>
 
   <script>
@@ -37,25 +38,261 @@
         extend: {
           fontFamily: {
             sans: ['Pretendard', '-apple-system', 'sans-serif'],
-            fun: ['Gaegu', 'cursive', 'sans-serif'],
+            fun: ['JetBrains Mono', 'monospace'],
             mono: ['JetBrains Mono', 'monospace'],
           },
           colors: {
-            butter: '#FFFDF0',
-            creamy: '#FFF9ED',
-            coral: '#FF6B6B',
-            sunshine: '#FFD166',
-            mint: '#06D6A0',
-            bubble: '#118AB2',
-            lavender: '#E8EAFF',
-            popPink: '#FF85A1',
-            darkPop: '#1E232A'
+            "emerald": {
+              "50": "#112427",
+              "100": "#13302f",
+              "200": "#17453c",
+              "300": "#1d6450",
+              "400": "#34d399",
+              "500": "#34d399",
+              "600": "#52daa8",
+              "700": "#75e1ba",
+              "800": "#8fe7c7",
+              "900": "#a4ebd1",
+              "950": "#aeedd6"
+            },
+            "green": {
+              "50": "#122525",
+              "100": "#16312b",
+              "200": "#1d4836",
+              "300": "#276846",
+              "400": "#4ade80",
+              "500": "#4ade80",
+              "600": "#65e393",
+              "700": "#84e9a9",
+              "800": "#9bedb9",
+              "900": "#aef0c6",
+              "950": "#b7f2cc"
+            },
+            "teal": {
+              "50": "#10242b",
+              "100": "#123034",
+              "200": "#154546",
+              "300": "#1a6460",
+              "400": "#2dd4bf",
+              "500": "#2dd4bf",
+              "600": "#4cdac9",
+              "700": "#70e2d3",
+              "800": "#8ce7dc",
+              "900": "#a0ece2",
+              "950": "#abeee5"
+            },
+            "blue": {
+              "50": "#142030",
+              "100": "#19293d",
+              "200": "#233956",
+              "300": "#305079",
+              "400": "#60a5fa",
+              "500": "#60a5fa",
+              "600": "#78b2fb",
+              "700": "#93c2fc",
+              "800": "#a8cefc",
+              "900": "#b7d6fd",
+              "950": "#bfdbfd"
+            },
+            "sky": {
+              "50": "#112230",
+              "100": "#132c3d",
+              "200": "#183f55",
+              "300": "#1f5a78",
+              "400": "#38bdf8",
+              "500": "#38bdf8",
+              "600": "#56c7f9",
+              "700": "#78d2fa",
+              "800": "#92dbfb",
+              "900": "#a5e1fc",
+              "950": "#afe5fc"
+            },
+            "cyan": {
+              "50": "#0f242f",
+              "100": "#10303c",
+              "200": "#124553",
+              "300": "#166474",
+              "400": "#22d3ee",
+              "500": "#22d3ee",
+              "600": "#43daf1",
+              "700": "#69e1f3",
+              "800": "#85e7f6",
+              "900": "#9cebf7",
+              "950": "#a7edf8"
+            },
+            "rose": {
+              "50": "#221b25",
+              "100": "#31212c",
+              "200": "#4b2b37",
+              "300": "#713a48",
+              "400": "#fb7185",
+              "500": "#fb7185",
+              "600": "#fc8697",
+              "700": "#fc9eac",
+              "800": "#fdb1bc",
+              "900": "#fdbfc8",
+              "950": "#fdc6ce"
+            },
+            "pink": {
+              "50": "#221c2a",
+              "100": "#302133",
+              "200": "#492c44",
+              "300": "#6e3b5d",
+              "400": "#f472b6",
+              "500": "#f472b6",
+              "600": "#f687c1",
+              "700": "#f89fcd",
+              "800": "#f9b1d7",
+              "900": "#fac0de",
+              "950": "#fbc7e2"
+            },
+            "red": {
+              "50": "#221b24",
+              "100": "#302129",
+              "200": "#4a2b32",
+              "300": "#703a40",
+              "400": "#f87171",
+              "500": "#f87171",
+              "600": "#f98686",
+              "700": "#fa9e9e",
+              "800": "#fbb1b1",
+              "900": "#fcbfbf",
+              "950": "#fcc6c6"
+            },
+            "yellow": {
+              "50": "#22241b",
+              "100": "#312f1b",
+              "200": "#4b431a",
+              "300": "#716119",
+              "400": "#facc15",
+              "500": "#facc15",
+              "600": "#fbd438",
+              "700": "#fcdc60",
+              "800": "#fce37e",
+              "900": "#fde896",
+              "950": "#fdeba1"
+            },
+            "amber": {
+              "50": "#22221d",
+              "100": "#312d1d",
+              "200": "#4b401e",
+              "300": "#715b1f",
+              "400": "#fbbf24",
+              "500": "#fbbf24",
+              "600": "#fcc945",
+              "700": "#fcd36a",
+              "800": "#fddc87",
+              "900": "#fde29c",
+              "950": "#fde5a7"
+            },
+            "orange": {
+              "50": "#221e1f",
+              "100": "#312621",
+              "200": "#4b3424",
+              "300": "#714829",
+              "400": "#fb923c",
+              "500": "#fb923c",
+              "600": "#fca259",
+              "700": "#fcb57a",
+              "800": "#fdc394",
+              "900": "#fdcea7",
+              "950": "#fdd3b1"
+            },
+            "purple": {
+              "50": "#1d1d30",
+              "100": "#28243e",
+              "200": "#3c3056",
+              "300": "#58427a",
+              "400": "#c084fc",
+              "500": "#c084fc",
+              "600": "#c996fc",
+              "700": "#d4abfd",
+              "800": "#dcbbfd",
+              "900": "#e3c8fe",
+              "950": "#e6cefe"
+            },
+            "violet": {
+              "50": "#1b1e30",
+              "100": "#24253d",
+              "200": "#353256",
+              "300": "#4e4579",
+              "400": "#a78bfa",
+              "500": "#a78bfa",
+              "600": "#b49cfb",
+              "700": "#c3b0fc",
+              "800": "#cfbffc",
+              "900": "#d7cbfd",
+              "950": "#dcd1fd"
+            },
+            "indigo": {
+              "50": "#171e30",
+              "100": "#1e253d",
+              "200": "#2b3255",
+              "300": "#3e4678",
+              "400": "#818cf8",
+              "500": "#818cf8",
+              "600": "#949df9",
+              "700": "#a9b1fa",
+              "800": "#bac0fb",
+              "900": "#c6cbfc",
+              "950": "#cdd1fc"
+            },
+            "fuchsia": {
+              "50": "#211c30",
+              "100": "#2e223d",
+              "200": "#462e55",
+              "300": "#693e79",
+              "400": "#e879f9",
+              "500": "#e879f9",
+              "600": "#eb8dfa",
+              "700": "#efa4fb",
+              "800": "#f2b5fc",
+              "900": "#f5c3fc",
+              "950": "#f6c9fd"
+            },
+            "lime": {
+              "50": "#1a261e",
+              "100": "#243320",
+              "200": "#344a22",
+              "300": "#4c6c26",
+              "400": "#a3e635",
+              "500": "#a3e635",
+              "600": "#b1ea53",
+              "700": "#c0ee76",
+              "800": "#ccf190",
+              "900": "#d6f4a4",
+              "950": "#daf5ae"
+            },
+            "slate": {
+              "50": "#111923",
+              "100": "#16202c",
+              "200": "#223041",
+              "300": "#33465c",
+              "400": "#8597ab",
+              "500": "#9cadbf",
+              "600": "#b6c3d1",
+              "700": "#cbd5df",
+              "800": "#dde4ec",
+              "900": "#edf1f5",
+              "950": "#f6f8fa"
+            },
+            "white": "#0d131c",
+            "butter": "#06090f",
+            "creamy": "#0f1722",
+            "coral": "#ff3d7f",
+            "sunshine": "#f9e94e",
+            "mint": "#2cf5c4",
+            "bubble": "#38e1ff",
+            "lavender": "#161c33",
+            "popPink": "#ff2e88",
+            "darkPop": "#e6edf3"
           },
+          borderRadius: { 'md': '3px', 'lg': '4px', 'xl': '5px', '2xl': '7px', '3xl': '10px' },
           boxShadow: {
-            'pop': '3px 3px 0px #1E232A',
-            'pop-lg': '5px 5px 0px #1E232A',
-            'pop-sm': '2px 2px 0px #1E232A',
-            'pop-hover': '1px 1px 0px #1E232A',
+            'pop': '3px 3px 0 0 rgba(255,46,136,.55)',
+            'pop-lg': '0 0 0 1px rgba(56,225,255,.18), 5px 5px 0 0 rgba(255,46,136,.5), 0 0 28px rgba(56,225,255,.08)',
+            'pop-sm': '2px 2px 0 0 rgba(56,225,255,.45)',
+            'pop-hover': '1px 1px 0 0 rgba(56,225,255,.6)',
           },
           animation: {
             'bounce-gentle': 'bounceGentle 2.2s infinite ease-in-out',
@@ -65,11 +302,11 @@
           keyframes: {
             bounceGentle: {
               '0%, 100%': { transform: 'translateY(0)' },
-              '50%': { transform: 'translateY(-6px)' },
+              '50%': { transform: 'translateY(-4px)' },
             },
             wiggle: {
-              '0%, 100%': { transform: 'rotate(-3deg)' },
-              '50%': { transform: 'rotate(3deg)' },
+              '0%, 100%': { opacity: '1' },
+              '50%': { opacity: '.55' },
             }
           }
         }
@@ -78,24 +315,40 @@
   </script>
 
   <style>
-    /* Neobrutalism custom styling */
+    /* Cyberpunk theme: dark panels, neon cyan/magenta accents, high-contrast text */
     body {
-      background-color: #FFFDF0;
-      color: #1E232A;
-      background-image: radial-gradient(#E2DFD2 1.2px, transparent 1.2px);
-      background-size: 18px 18px;
+      background-color: #06090f;
+      color: #e6edf3;
+      background-image:
+        radial-gradient(ellipse 80% 40% at 50% -5%, rgba(255,46,136,.16), transparent 70%),
+        radial-gradient(ellipse 60% 35% at 100% 30%, rgba(56,225,255,.08), transparent 70%),
+        linear-gradient(rgba(56,225,255,.045) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(56,225,255,.045) 1px, transparent 1px);
+      background-size: auto, auto, 26px 26px, 26px 26px;
+      background-attachment: fixed;
     }
+    .border-darkPop { border-color: rgba(103,232,249,.32) !important; }
+    .bg-darkPop { background-color: #38e1ff !important; color: #06090f !important; }
+    h1, h2, h3 { letter-spacing: -0.01em; }
+    h1 { text-shadow: 0 0 14px rgba(56,225,255,.45); }
+    .bg-slate-900 { background-color: #020409 !important; }
+    .bg-slate-800 { background-color: #0a0f16 !important; }
+    .bg-sunshine, .bg-sunshine *, .bg-mint, .bg-mint *, .bg-coral, .bg-coral *,
+    .bg-popPink, .bg-popPink *, .bg-bubble, .bg-bubble *, .bg-sky-400, .bg-sky-400 *,
+    .bg-emerald-400, .bg-emerald-400 * { color: #06090f !important; }
+    .neon-tag { text-shadow: 0 0 8px rgba(255,46,136,.7); }
 
     .pop-card {
-      transition: all 0.15s cubic-bezier(0.34, 1.56, 0.64, 1);
+      transition: transform .15s ease, box-shadow .15s ease, border-color .15s ease;
     }
     .pop-card:hover {
       transform: translate(-2px, -2px);
-      box-shadow: 5px 5px 0px #1E232A;
+      border-color: rgba(56,225,255,.75) !important;
+      box-shadow: 4px 4px 0 0 rgba(255,46,136,.7), 0 0 18px rgba(56,225,255,.22);
     }
     .pop-card:active {
-      transform: translate(2px, 2px);
-      box-shadow: 1px 1px 0px #1E232A;
+      transform: translate(1px, 1px);
+      box-shadow: 1px 1px 0 0 rgba(56,225,255,.6);
     }
 
     /* 3D Card Flip Styles */
@@ -124,10 +377,10 @@
       width: 6px;
     }
     ::-webkit-scrollbar-track {
-      background: #FFFDF0;
+      background: #06090f;
     }
     ::-webkit-scrollbar-thumb {
-      background: #1E232A;
+      background: #ff2e88;
       border-radius: 9999px;
     }
   </style>
@@ -141,9 +394,9 @@
     <header class="flex items-center justify-between mb-3 px-1">
       <div class="flex items-center gap-2">
         <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-sunshine border-2 border-darkPop font-mono text-xs font-bold shadow-pop-sm">
-          ⚡
+          <i data-lucide="zap" class="w-3.5 h-3.5 inline-block align-[-3px]"></i>
         </span>
-        <span class="text-xs font-bold tracking-tight text-slate-800">Physical AI & Robotics</span>
+        <span class="text-xs font-bold tracking-wider text-slate-800 font-mono">HENRY_SHIN // PORTFOLIO</span>
       </div>
 
       <div class="flex items-center gap-1.5">
@@ -162,14 +415,11 @@
 
     <!-- Profile Hero Card -->
     <section class="bg-white border-2 border-darkPop shadow-pop-lg rounded-3xl p-5 mb-3.5 relative overflow-hidden">
-      <span class="absolute -top-1 -right-2 bg-popPink text-white font-fun text-xs sm:text-sm font-bold px-3 py-1 rounded-full border-2 border-darkPop shadow-pop-sm rotate-12 select-none">
-        Physical AI ✨
-      </span>
 
       <div class="flex flex-col items-center text-center pt-2">
         <!-- Interactive Avatar with cute robot ring -->
         <div class="relative mb-3.5 group cursor-pointer" onclick="fireCuteConfetti()">
-          <div class="w-24 h-24 rounded-full border-2 border-darkPop p-1 bg-gradient-to-tr from-sunshine via-popPink to-mint shadow-pop-sm group-hover:rotate-6 transition-transform">
+          <div class="w-24 h-24 rounded-full border-2 border-darkPop p-1 bg-gradient-to-tr from-sunshine via-popPink to-mint shadow-pop-sm transition-transform">
             <img 
               src="https://github.com/henry2craftman.png?size=400" 
               alt="Henry Shin 프로필 사진" 
@@ -180,7 +430,7 @@
           </div>
           <!-- Click badge on avatar -->
           <span class="absolute -bottom-1 -right-1 bg-white border-2 border-darkPop text-xs font-bold rounded-full p-1 shadow-pop-sm animate-wiggle">
-            🤖
+            <i data-lucide="cpu" class="w-3.5 h-3.5 inline-block align-[-3px]"></i>
           </span>
         </div>
 
@@ -189,43 +439,40 @@
           신태욱 <span class="text-xs font-bold text-slate-500 font-mono bg-slate-100 px-2 py-0.5 rounded-full border border-darkPop">Henry Shin</span>
         </h1>
         
-        <p class="text-xs font-extrabold text-slate-800 mb-2 bg-sunshine/40 px-3 py-1.5 rounded-2xl border-2 border-darkPop leading-relaxed">
-          Industrial Digital Twin & Robotics Simulation Engineer<br>
-          <span class="text-slate-600 font-bold">Technology Translator for Physical AI</span>
+        <p class="text-xs font-extrabold text-slate-800 mb-2 bg-cyan-100 px-3 py-1.5 rounded-2xl border-2 border-darkPop leading-relaxed">
+          로보틱스 시뮬레이션 · 디지털 트윈 엔지니어<br>
+          <span class="text-slate-600 font-bold">Isaac Sim · Omniverse · 강화학습 · VLA</span>
         </p>
 
-        <!-- Domain Expertise Badges -->
-        <div class="flex items-center justify-center gap-1.5 mb-3 flex-wrap">
-          <span class="text-[11px] font-extrabold px-2.5 py-0.5 rounded-full bg-darkPop text-white border border-darkPop shadow-pop-sm">
-            ⚡ Physical AI Specialist
-          </span>
-          <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-blue-100 text-blue-900 border border-darkPop shadow-pop-sm">
-            🏭 Industrial Digital Twin
-          </span>
-          <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-900 border border-darkPop shadow-pop-sm">
-            🎙️ Tech Instructor
-          </span>
-        </div>
-
         <!-- Live Status Bubble: 교육 및 최신 활동 -->
-        <div class="w-full bg-[#F6F8FA] border-2 border-darkPop rounded-2xl p-3 text-left shadow-pop-sm relative">
+        <div class="w-full bg-slate-50 border-2 border-darkPop rounded-2xl p-3 text-left shadow-pop-sm relative">
           <div class="flex items-center justify-between mb-1.5">
             <div class="flex items-center gap-1.5">
               <span class="relative flex h-2.5 w-2.5">
                 <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
                 <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-mint"></span>
               </span>
-              <span class="text-[11px] font-extrabold text-emerald-700 tracking-wide uppercase font-mono">CURRENTLY VIBING</span>
+              <span class="text-[11px] font-extrabold text-emerald-700 tracking-wide uppercase font-mono">NOW</span>
             </div>
-            <span class="text-[10px] bg-coral text-white px-2 py-0.5 rounded-full font-mono font-bold animate-pulse">HOT 🔥</span>
+            <span class="text-[10px] bg-coral text-white px-2 py-0.5 rounded-full font-mono font-bold animate-pulse">LIVE</span>
           </div>
           
           <div class="text-xs text-slate-800 space-y-2 leading-relaxed">
+            <!-- 0. 팀스파르타 Physical AI 트랙 (진행 중) -->
+            <div class="pl-2.5 border-l-2 border-bubble">
+              <p class="font-extrabold text-darkPop">
+                <i data-lucide="bot" class="w-3.5 h-3.5 inline-block align-[-3px]"></i> 팀스파르타 Physical AI Robotics Engineer 트랙
+              </p>
+              <p class="text-[11px] text-slate-500 mt-0.5">
+                Isaac Sim / Isaac Lab Sim-to-Real과 VLA(ACT, SmolVLA, GR00T)를 TurtleBot3·OpenMANIPULATOR에 적용 · 오프라인
+              </p>
+            </div>
+
             <!-- 1. 패스트캠퍼스 본강의 (진행 중) -->
             <div class="pl-2.5 border-l-2 border-coral">
               <a href="https://fastcampus.co.kr/data_online_digitaltwin" target="_blank" rel="noopener noreferrer" 
                  class="group inline-flex flex-wrap items-center gap-1 font-bold text-darkPop hover:text-bubble transition-colors">
-                <span class="font-extrabold">🎓 패스트캠퍼스 Physical AI 강좌 진행 중</span>
+                <span class="font-extrabold"><i data-lucide="graduation-cap" class="w-3.5 h-3.5 inline-block align-[-3px]"></i> 패스트캠퍼스 Physical AI 강좌 진행 중</span>
                 <i data-lucide="arrow-up-right" class="w-3.5 h-3.5 inline text-slate-400 group-hover:text-bubble"></i>
               </a>
               <p class="text-[11px] text-slate-500 mt-0.5">
@@ -236,18 +483,18 @@
             <!-- 2. 마이크로덕 Sim-to-Real -->
             <div class="pl-2.5 border-l-2 border-sunshine">
               <p class="font-bold text-darkPop">
-                🦆 마이크로덕 (MicroDuck) Sim-to-Real
+                <i data-lucide="footprints" class="w-3.5 h-3.5 inline-block align-[-3px]"></i> 마이크로덕 (MicroDuck) Sim-to-Real
               </p>
               <p class="text-[11px] text-slate-500 mt-0.5">
-                MuJoCo 강화학습으로 소형 이족 로봇 보행 학습 → 실기체 전이, 한/영 쇼츠 시리즈
+                MuJoCo PPO 보행 정책 + 서보 SysID로 실기체 전이, Visual SLAM·경로 계획 결합 · 모두콘 2026 발표
               </p>
             </div>
           </div>
 
           <div class="flex flex-wrap gap-1.5 mt-2.5">
-            <span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-white border border-darkPop text-slate-700 shadow-pop-sm">#패스트캠퍼스</span>
+            <span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-white border border-darkPop text-slate-700 shadow-pop-sm">#IsaacSim</span>
             <span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-white border border-darkPop text-slate-700 shadow-pop-sm">#NVIDIAOmniverse</span>
-            <span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-white border border-darkPop text-slate-700 shadow-pop-sm">#PhysicalAI</span>
+            <span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-white border border-darkPop text-slate-700 shadow-pop-sm">#VLA</span>
             <span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-white border border-darkPop text-slate-700 shadow-pop-sm">#MicroDuck</span>
           </div>
         </div>
@@ -257,16 +504,16 @@
     <!-- Navigation Tabs (Links, Career, Insights, Guestbook) -->
     <nav class="flex items-center justify-between gap-1 p-1 bg-white border-2 border-darkPop shadow-pop rounded-2xl mb-4 text-xs font-bold">
       <button onclick="changeTab('links')" id="btn-tab-links" class="tab-target flex-1 py-2 rounded-xl text-center transition-all bg-darkPop text-white shadow-pop-sm">
-        🚀 링크
+        <i data-lucide="link" class="w-3.5 h-3.5 inline-block align-[-3px]"></i> 링크
       </button>
       <button onclick="changeTab('career')" id="btn-tab-career" class="tab-target flex-1 py-2 rounded-xl text-center transition-all text-slate-600 hover:text-darkPop">
-        💼 주요 경력
+        <i data-lucide="briefcase" class="w-3.5 h-3.5 inline-block align-[-3px]"></i> 주요 경력
       </button>
       <button onclick="changeTab('insights')" id="btn-tab-insights" class="tab-target flex-1 py-2 rounded-xl text-center transition-all text-slate-600 hover:text-darkPop">
-        💡 인사이트
+        <i data-lucide="lightbulb" class="w-3.5 h-3.5 inline-block align-[-3px]"></i> 인사이트
       </button>
       <button onclick="changeTab('guestbook')" id="btn-tab-guestbook" class="tab-target flex-1 py-2 rounded-xl text-center transition-all text-slate-600 hover:text-darkPop">
-        💌 방명록
+        <i data-lucide="message-square" class="w-3.5 h-3.5 inline-block align-[-3px]"></i> 방명록
       </button>
     </nav>
 
@@ -275,11 +522,11 @@
 
       <!-- FastCampus Course (Top Featured) -->
       <a href="https://fastcampus.co.kr/data_online_digitaltwin" target="_blank" rel="noopener noreferrer" 
-         class="pop-card block bg-gradient-to-r from-[#FFF4D9] via-[#FFE8B3] to-[#FFD166]/60 border-2 border-darkPop shadow-pop rounded-2xl p-3.5 group hover:from-[#FFE8B3] hover:to-[#FFDE99]">
+         class="pop-card block bg-gradient-to-r from-cyan-100 via-slate-50 to-pink-200 border-2 border-darkPop shadow-pop rounded-2xl p-3.5 group hover:from-cyan-200 hover:to-pink-300">
         <div class="flex items-center justify-between">
           <div class="flex items-center gap-3">
-            <div class="w-11 h-11 rounded-2xl bg-coral text-white border-2 border-darkPop flex items-center justify-center text-xl shadow-pop-sm group-hover:rotate-12 transition-transform">
-              🎓
+            <div class="w-11 h-11 rounded-2xl bg-coral text-white border-2 border-darkPop flex items-center justify-center text-xl shadow-pop-sm transition-transform">
+              <i data-lucide="graduation-cap" class="w-5 h-5 inline-block align-[-3px]"></i>
             </div>
             <div class="text-left">
               <div class="flex items-center gap-1.5">
@@ -293,18 +540,58 @@
         </div>
       </a>
       
-      <!-- LinkedIn (Featured) -->
-      <a href="https://www.linkedin.com/in/henry-s-8a1b7b152/" target="_blank" rel="noopener noreferrer" 
-         class="pop-card block bg-[#E8EAFF] border-2 border-darkPop shadow-pop rounded-2xl p-3.5 group hover:bg-[#DCE1FF]">
+      <!-- NVIDIA PLM 2023 Talk -->
+      <a href="https://youtu.be/WrpE6T8RTzY" target="_blank" rel="noopener noreferrer"
+         class="pop-card block bg-white border-2 border-darkPop shadow-pop rounded-2xl p-3.5 group hover:bg-slate-50">
         <div class="flex items-center justify-between">
           <div class="flex items-center gap-3">
-            <div class="w-11 h-11 rounded-2xl bg-white border-2 border-darkPop flex items-center justify-center text-xl shadow-pop-sm group-hover:rotate-12 transition-transform">
-              💼
+            <div class="w-11 h-11 rounded-2xl bg-mint border-2 border-darkPop flex items-center justify-center text-xl shadow-pop-sm transition-transform">
+              <i data-lucide="mic" class="w-5 h-5 inline-block align-[-3px]"></i>
+            </div>
+            <div class="text-left">
+              <div class="flex items-center gap-1.5">
+                <span class="text-sm font-extrabold text-darkPop">NVIDIA PLM 2023 발표</span>
+                <span class="text-[10px] font-bold px-1.5 py-0.5 rounded-full bg-darkPop text-white border border-darkPop">VIDEO</span>
+              </div>
+              <p class="text-xs text-slate-600 mt-0.5">NVIDIA Omniverse 기반 개방형 디지털 트윈 구축 전략</p>
+            </div>
+          </div>
+          <i data-lucide="arrow-up-right" class="w-5 h-5 text-darkPop group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"></i>
+        </div>
+      </a>
+
+      <!-- Moducon 2026 Talk -->
+      <button type="button" onclick="changeTab('career'); setTimeout(()=>document.getElementById('talks').scrollIntoView({behavior:'smooth', block:'start'}), 50)"
+         class="pop-card block w-full bg-white border-2 border-darkPop shadow-pop rounded-2xl p-3.5 group hover:bg-slate-50">
+        <div class="flex items-center justify-between">
+          <div class="flex items-center gap-3">
+            <div class="w-11 h-11 rounded-2xl bg-popPink border-2 border-darkPop flex items-center justify-center text-xl shadow-pop-sm transition-transform">
+              <i data-lucide="footprints" class="w-5 h-5 inline-block align-[-3px]"></i>
+            </div>
+            <div class="text-left">
+              <div class="flex items-center gap-1.5">
+                <span class="text-sm font-extrabold text-darkPop">모두콘 2026 발표 2건</span>
+                <span class="text-[10px] font-bold px-1.5 py-0.5 rounded-full bg-coral text-white border border-darkPop">12.12</span>
+              </div>
+              <p class="text-xs text-slate-600 mt-0.5">오리 로봇 강화학습 · 피지컬AI 교육 현장 설계</p>
+            </div>
+          </div>
+          <i data-lucide="chevron-right" class="w-5 h-5 text-darkPop inline-block align-[-3px]"></i>
+        </div>
+      </button>
+
+      <!-- LinkedIn (Featured) -->
+      <a href="https://www.linkedin.com/in/henry-s-8a1b7b152/" target="_blank" rel="noopener noreferrer" 
+         class="pop-card block bg-indigo-50 border-2 border-darkPop shadow-pop rounded-2xl p-3.5 group hover:bg-indigo-100">
+        <div class="flex items-center justify-between">
+          <div class="flex items-center gap-3">
+            <div class="w-11 h-11 rounded-2xl bg-white border-2 border-darkPop flex items-center justify-center text-xl shadow-pop-sm transition-transform">
+              <i data-lucide="briefcase-business" class="w-5 h-5 inline-block align-[-3px]"></i>
             </div>
             <div class="text-left">
               <div class="flex items-center gap-1.5">
                 <span class="text-sm font-extrabold text-darkPop">LinkedIn 프로필 연결</span>
-                <span class="text-[10px] font-bold px-1.5 py-0.5 rounded-full bg-[#0077B5] text-white border border-darkPop">CONNECT</span>
+                <span class="text-[10px] font-bold px-1.5 py-0.5 rounded-full bg-sky-400 text-white border border-darkPop">CONNECT</span>
               </div>
               <p class="text-xs text-slate-600 mt-0.5">주요 경력 및 Physical AI 네트워킹</p>
             </div>
@@ -315,11 +602,11 @@
 
       <!-- Free ROS2 Course & Tech Blog -->
       <a href="https://blog.naver.com/henry2craftman" target="_blank" rel="noopener noreferrer" 
-         class="pop-card block bg-[#E8F8F5] border-2 border-darkPop shadow-pop rounded-2xl p-3.5 group hover:bg-[#D5F5EE]">
+         class="pop-card block bg-emerald-50 border-2 border-darkPop shadow-pop rounded-2xl p-3.5 group hover:bg-emerald-100">
         <div class="flex items-center justify-between">
           <div class="flex items-center gap-3">
-            <div class="w-11 h-11 rounded-2xl bg-white border-2 border-darkPop flex items-center justify-center text-xl shadow-pop-sm group-hover:rotate-12 transition-transform">
-              📗
+            <div class="w-11 h-11 rounded-2xl bg-white border-2 border-darkPop flex items-center justify-center text-xl shadow-pop-sm transition-transform">
+              <i data-lucide="book-open" class="w-5 h-5 inline-block align-[-3px]"></i>
             </div>
             <div class="text-left">
               <div class="flex items-center gap-1.5">
@@ -338,8 +625,8 @@
          class="pop-card block bg-white border-2 border-darkPop shadow-pop rounded-2xl p-3.5 group hover:bg-slate-50">
         <div class="flex items-center justify-between">
           <div class="flex items-center gap-3">
-            <div class="w-11 h-11 rounded-2xl bg-sunshine border-2 border-darkPop flex items-center justify-center text-xl shadow-pop-sm group-hover:rotate-12 transition-transform">
-              💻
+            <div class="w-11 h-11 rounded-2xl bg-sunshine border-2 border-darkPop flex items-center justify-center text-xl shadow-pop-sm transition-transform">
+              <i data-lucide="code-xml" class="w-5 h-5 inline-block align-[-3px]"></i>
             </div>
             <div class="text-left">
               <div class="flex items-center gap-1.5">
@@ -358,8 +645,8 @@
          class="pop-card block bg-white border-2 border-darkPop shadow-pop rounded-2xl p-3.5 group hover:bg-slate-50">
         <div class="flex items-center justify-between">
           <div class="flex items-center gap-3">
-            <div class="w-11 h-11 rounded-2xl bg-[#FFE4E6] border-2 border-darkPop flex items-center justify-center text-xl shadow-pop-sm group-hover:rotate-12 transition-transform">
-              🤖
+            <div class="w-11 h-11 rounded-2xl bg-rose-100 border-2 border-darkPop flex items-center justify-center text-xl shadow-pop-sm transition-transform">
+              <i data-lucide="at-sign" class="w-5 h-5 inline-block align-[-3px]"></i>
             </div>
             <div class="text-left">
               <span class="text-sm font-extrabold text-darkPop block">Threads & Instagram</span>
@@ -376,7 +663,7 @@
         <button onclick="copyInfo('henry2craftman@gmail.com', '이메일 주소가 복사되었습니다! 💌')" 
                 class="pop-card bg-white border-2 border-darkPop shadow-pop rounded-2xl p-3 text-left group">
           <div class="flex items-center gap-2">
-            <span class="text-base">📫</span>
+            <i data-lucide="mail" class="w-4 h-4 inline-block align-[-3px]"></i>
             <div>
               <span class="text-[10px] font-bold text-slate-500 uppercase block">EMAIL</span>
               <span class="text-xs font-extrabold text-darkPop truncate block">메일 주소 복사</span>
@@ -387,7 +674,7 @@
         <a href="tel:010-8467-1924" onclick="fireCuteConfetti()" 
            class="pop-card bg-white border-2 border-darkPop shadow-pop rounded-2xl p-3 text-left group block hover:bg-emerald-50/50">
           <div class="flex items-center gap-2">
-            <span class="text-base">🤙</span>
+            <i data-lucide="phone" class="w-4 h-4 inline-block align-[-3px]"></i>
             <div>
               <span class="text-[10px] font-bold text-slate-500 uppercase block">PHONE CALL</span>
               <span class="text-xs font-extrabold text-darkPop truncate block">010-8467-1924</span>
@@ -404,7 +691,7 @@
       <div class="bg-gradient-to-br from-white via-creamy to-sunshine/20 border-2 border-darkPop shadow-pop rounded-2xl p-3.5">
         <div class="flex items-center justify-between mb-2">
           <div class="flex items-center gap-1.5">
-            <span class="text-base">🏆</span>
+            <i data-lucide="activity" class="w-4 h-4 inline-block align-[-3px]"></i>
             <h2 class="text-xs font-black text-darkPop uppercase tracking-wider font-mono">TRACK RECORD</h2>
           </div>
           <span class="text-[10px] font-black px-2 py-0.5 rounded-full bg-darkPop text-white shadow-pop-sm">
@@ -416,22 +703,22 @@
         <div class="grid grid-cols-2 gap-2 text-left mb-2.5">
           <div class="bg-white p-2.5 rounded-xl border border-darkPop shadow-pop-sm">
             <div class="flex items-center gap-1 text-[11px] font-bold text-blue-700 mb-0.5">
-              <span>🏢</span> 산업체 R&D 트랙
+              <i data-lucide="building-2" class="w-3.5 h-3.5 inline-block align-[-3px]"></i> 산업체 R&D 트랙
             </div>
             <div class="text-xs font-black text-darkPop leading-snug">
               로보틱스 · 비전 · 팀 리드
             </div>
-            <p class="text-[10px] text-slate-500 mt-1">국방/AI Hub 과제 리딩 및 NVIDIA PLM 연사</p>
+            <p class="text-[10px] text-slate-500 mt-1">삼성DX Omniverse 디지털 트윈 · 9인 팀 리드 · NVIDIA PLM 연사</p>
           </div>
 
           <div class="bg-white p-2.5 rounded-xl border border-darkPop shadow-pop-sm">
             <div class="flex items-center gap-1 text-[11px] font-bold text-emerald-700 mb-0.5">
-              <span>🎓</span> 테크 교육 트랙
+              <i data-lucide="graduation-cap" class="w-3.5 h-3.5 inline-block align-[-3px]"></i> 테크 교육 트랙
             </div>
             <div class="text-xs font-black text-darkPop leading-snug">
               신기술 전문 강의 & 멘토링
             </div>
-            <p class="text-[10px] text-slate-500 mt-1">패스트캠퍼스 본강의 · 판교 캠퍼스 · KDT 전담</p>
+            <p class="text-[10px] text-slate-500 mt-1">9개 기관 · 누적 300명+ · 프로젝트 25팀 멘토링</p>
           </div>
         </div>
 
@@ -446,48 +733,48 @@
       <div class="bg-white border-2 border-darkPop shadow-pop rounded-2xl p-3.5">
         <div class="flex items-center justify-between mb-2.5">
           <h3 class="text-xs font-black text-darkPop flex items-center gap-1.5">
-            <span>⚡</span> 핵심 역량 및 강의 가능 분야
+            <i data-lucide="zap" class="w-3.5 h-3.5 inline-block align-[-3px]"></i> 핵심 역량 및 강의 가능 분야
           </h3>
           <span class="text-[10px] font-mono font-bold text-slate-500 bg-slate-100 px-2 py-0.5 rounded-full border border-darkPop">CORE 4</span>
         </div>
 
         <div class="grid grid-cols-1 gap-1.5 text-xs">
           <!-- Competency 1 -->
-          <div class="p-2 rounded-xl bg-[#FFF9ED] border border-darkPop flex items-start gap-2">
-            <span class="text-base leading-none mt-0.5">🌐</span>
+          <div class="p-2 rounded-xl bg-yellow-50 border border-darkPop flex items-start gap-2">
+            <span class="mt-0.5 text-bubble"><i data-lucide="box" class="w-4 h-4 inline-block align-[-3px]"></i></span>
             <div>
-              <span class="font-extrabold text-darkPop block text-[11px]">Physical AI & Digital Twin</span>
+              <span class="font-extrabold text-darkPop block text-[11px]">Isaac Sim / OpenUSD 로봇 디지털 트윈</span>
               <p class="text-[10px] text-slate-600 leading-tight mt-0.5">
-                NVIDIA Omniverse 기반 로봇 제어 환경 구축, 스마트팩토리 가상공장 설계, 고정밀 합성 데이터셋 생성
+                SimReady 에셋, 물리 재질·충돌 설정, URDF → USD Articulation, Joint Drive 튜닝, 합성 데이터
               </p>
             </div>
           </div>
 
           <!-- Competency 2 -->
-          <div class="p-2 rounded-xl bg-[#E8EAFF] border border-darkPop flex items-start gap-2">
-            <span class="text-base leading-none mt-0.5">🥽</span>
+          <div class="p-2 rounded-xl bg-indigo-50 border border-darkPop flex items-start gap-2">
+            <span class="mt-0.5 text-bubble"><i data-lucide="brain" class="w-4 h-4 inline-block align-[-3px]"></i></span>
             <div>
-              <span class="font-extrabold text-darkPop block text-[11px]">Unity XR & 실감형 시뮬레이션</span>
+              <span class="font-extrabold text-darkPop block text-[11px]">로봇 학습 · Sim-to-Real</span>
               <p class="text-[10px] text-slate-600 leading-tight mt-0.5">
-                Unity 3D 기반 인터랙티브 시스템 아키텍처, VR/AR/MR 실감형 시뮬레이션 파이프라인
+                MuJoCo / Isaac 강화학습(PPO), System ID, LeRobot 데이터 수집과 ACT·SmolVLA 학습
               </p>
             </div>
           </div>
 
           <!-- Competency 3 -->
-          <div class="p-2 rounded-xl bg-[#E8F8F5] border border-darkPop flex items-start gap-2">
-            <span class="text-base leading-none mt-0.5">🦾</span>
+          <div class="p-2 rounded-xl bg-emerald-50 border border-darkPop flex items-start gap-2">
+            <span class="mt-0.5 text-bubble"><i data-lucide="bot" class="w-4 h-4 inline-block align-[-3px]"></i></span>
             <div>
-              <span class="font-extrabold text-darkPop block text-[11px]">로보틱스 & 머신비전</span>
+              <span class="font-extrabold text-darkPop block text-[11px]">로봇 모델링 · ROS 2 · 머신비전 · XR</span>
               <p class="text-[10px] text-slate-600 leading-tight mt-0.5">
-                로봇 기구학 시뮬레이션, 산업용 머신비전 검사 소프트웨어 개발 및 자동화 시스템 연동
+                URDF·MJCF·USD 모델링, ROS 2, 산업용 머신비전 검사 SW, Unity 3D / XR 시뮬레이션
               </p>
             </div>
           </div>
 
           <!-- Competency 4 -->
-          <div class="p-2 rounded-xl bg-[#FFE8EE] border border-darkPop flex items-start gap-2">
-            <span class="text-base leading-none mt-0.5">👨‍🏫</span>
+          <div class="p-2 rounded-xl bg-pink-50 border border-darkPop flex items-start gap-2">
+            <span class="mt-0.5 text-bubble"><i data-lucide="presentation" class="w-4 h-4 inline-block align-[-3px]"></i></span>
             <div>
               <span class="font-extrabold text-darkPop block text-[11px]">전문 교육 & 프로젝트 멘토링</span>
               <p class="text-[10px] text-slate-600 leading-tight mt-0.5">
@@ -498,16 +785,98 @@
         </div>
       </div>
 
+      <!-- Featured Projects -->
+      <div class="bg-white border-2 border-darkPop shadow-pop rounded-2xl p-3.5">
+        <div class="flex items-center justify-between mb-2.5">
+          <h3 class="text-xs font-black text-darkPop flex items-center gap-1.5">
+            <i data-lucide="wrench" class="w-3.5 h-3.5 inline-block align-[-3px]"></i> 대표 프로젝트
+          </h3>
+          <span class="text-[10px] font-mono font-bold text-slate-500 bg-slate-100 px-2 py-0.5 rounded-full border border-darkPop">2026</span>
+        </div>
+
+        <div class="grid grid-cols-1 gap-1.5 text-xs">
+          <a href="https://www.threads.com/@korean.henry/post/DgsP778ETb8" target="_blank" rel="noopener noreferrer" class="p-2 rounded-xl bg-yellow-50 border border-darkPop flex items-start gap-2 hover:bg-yellow-100">
+            <span class="mt-0.5 text-bubble"><i data-lucide="footprints" class="w-4 h-4 inline-block align-[-3px]"></i></span>
+            <div>
+              <span class="font-extrabold text-darkPop block text-[11px]">마이크로덕 · 강화학습 보행 이족 로봇</span>
+              <p class="text-[10px] text-slate-600 leading-tight mt-0.5">
+                MuJoCo PPO로 걷기·회전·일어서기 학습, 서보 SysID로 실기체 전이, Visual SLAM·경로 계획 결합 · 모두콘 2026 공동 발표
+              </p>
+            </div>
+          </a>
+
+          <div class="p-2 rounded-xl bg-indigo-50 border border-darkPop flex items-start gap-2">
+            <span class="mt-0.5 text-bubble"><i data-lucide="bot" class="w-4 h-4 inline-block align-[-3px]"></i></span>
+            <div>
+              <span class="font-extrabold text-darkPop block text-[11px]">SO-101 LeRobot 모방학습 · VLA 커리큘럼</span>
+              <p class="text-[10px] text-slate-600 leading-tight mt-0.5">
+                텔레오퍼레이션 → 데이터셋 녹화·검수 → ACT 학습 → 실물 평가 20단계, SmolVLA로 언어 지시 기반 조작 학습
+              </p>
+            </div>
+          </div>
+
+          <div class="p-2 rounded-xl bg-emerald-50 border border-darkPop flex items-start gap-2">
+            <span class="mt-0.5 text-bubble"><i data-lucide="factory" class="w-4 h-4 inline-block align-[-3px]"></i></span>
+            <div>
+              <span class="font-extrabold text-darkPop block text-[11px]">promptSimReady · 프롬프트 기반 가상공장 빌더</span>
+              <p class="text-[10px] text-slate-600 leading-tight mt-0.5">
+                자연어로 공장 레이아웃 생성, SimReady 에셋 2,595종과 로봇 93종으로 장면 구성, MJCF·USD로 내보내기
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Talks -->
+      <div id="talks" class="bg-white border-2 border-darkPop shadow-pop rounded-2xl p-3.5">
+        <div class="flex items-center justify-between mb-2.5">
+          <h3 class="text-xs font-black text-darkPop flex items-center gap-1.5">
+            <i data-lucide="mic" class="w-3.5 h-3.5 inline-block align-[-3px]"></i> 발표
+          </h3>
+          <span class="text-[10px] font-mono font-bold text-slate-500 bg-slate-100 px-2 py-0.5 rounded-full border border-darkPop">TALKS 2</span>
+        </div>
+
+        <div class="grid grid-cols-1 gap-1.5 text-xs">
+          <div class="p-2.5 rounded-xl bg-pink-50 border border-darkPop">
+            <div class="flex items-center justify-between gap-2 mb-1">
+              <span class="font-extrabold text-darkPop text-[11px]">모두콘 2026 · 이화여대 ECC · 2건</span>
+              <span class="text-[10px] font-mono font-bold text-pink-700 shrink-0">2026.12.12</span>
+            </div>
+            <ul class="space-y-1">
+              <li>
+                <p class="text-[11px] font-bold text-bubble leading-snug">「오리가 걷기 시작했다: 모방학습·강화학습으로 보는 마이크로 덕」</p>
+                <p class="text-[10px] text-slate-600">학습된 걷기 정책(PPO)과 SLAM·A* 경로 계획의 계층 통합 · 남두현 님과 공동 발표</p>
+              </li>
+              <li>
+                <p class="text-[11px] font-bold text-bubble leading-snug">「피지컬AI 교육을 위한 입체적인 현장 설계와 사업 성과 공유」</p>
+                <p class="text-[10px] text-slate-600">대학·모두의연구소 피지컬AI 부트캠프 운영 경험과 차년도 교육 로드맵</p>
+              </li>
+            </ul>
+          </div>
+
+          <a href="https://youtu.be/WrpE6T8RTzY" target="_blank" rel="noopener noreferrer" class="block p-2.5 rounded-xl bg-emerald-50 border border-darkPop hover:bg-emerald-100">
+            <div class="flex items-center justify-between gap-2 mb-0.5">
+              <span class="font-extrabold text-darkPop text-[11px]">NVIDIA PLM 컨퍼런스 2023 <i data-lucide="arrow-up-right" class="w-3 h-3 inline-block align-[-3px]"></i></span>
+              <span class="text-[10px] font-mono font-bold text-emerald-700 shrink-0">2023</span>
+            </div>
+            <p class="text-[11px] font-bold text-bubble leading-snug">
+              「NVIDIA Omniverse 기반 개방형 디지털 트윈 구축 전략」
+            </p>
+            <p class="text-[10px] text-slate-500 mt-0.5">씨이랩 Graphics Team 팀장으로 발표</p>
+          </a>
+        </div>
+      </div>
+
       <!-- Career Sub-Filter Buttons -->
       <div class="flex items-center gap-1.5 p-1 bg-white border-2 border-darkPop shadow-pop-sm rounded-xl text-xs font-bold">
         <button onclick="filterCareer('all')" id="filter-btn-all" class="career-filter-btn flex-1 py-1 rounded-lg text-center transition-all bg-darkPop text-white shadow-pop-sm">
-          전체 (11)
+          전체 (15)
         </button>
         <button onclick="filterCareer('industry')" id="filter-btn-industry" class="career-filter-btn flex-1 py-1 rounded-lg text-center transition-all text-slate-600 hover:text-darkPop">
-          🏢 산업체 R&D (5)
+          <i data-lucide="building-2" class="w-3.5 h-3.5 inline-block align-[-3px]"></i> 산업체 R&D (5)
         </button>
         <button onclick="filterCareer('education')" id="filter-btn-education" class="career-filter-btn flex-1 py-1 rounded-lg text-center transition-all text-slate-600 hover:text-darkPop">
-          🎓 테크 교육 (6)
+          <i data-lucide="graduation-cap" class="w-3.5 h-3.5 inline-block align-[-3px]"></i> 테크 교육 (10)
         </button>
       </div>
 
@@ -566,15 +935,16 @@
             </a>
           </div>
           <p class="text-xs font-bold text-slate-700 mb-1">
-            Robotics Simulation Engineer
+            Robotics Simulation Engineer · 2026.06 – 2026.09
           </p>
           <p class="text-xs text-slate-600 leading-relaxed mb-2">
-            3D CAD/메시 기반 로봇 물리 시뮬레이션 및 Isaac Sim / Isaac Lab 기반 로봇 제어 환경 구축
+            VR 텔레오퍼레이션 기반 Sim-to-Real 연구(LAN 케이블 삽입 정밀 조작 시연), 3D CAD·메시로 SimReady 에셋 제작, 시스템 식별(SysID)로 시뮬레이션 로봇 동특성을 실물에 맞춤
           </p>
           <div class="flex flex-wrap gap-1 text-[10px] font-bold">
             <span class="px-2 py-0.5 bg-emerald-100 rounded-md border border-darkPop">Isaac Sim</span>
-            <span class="px-2 py-0.5 bg-indigo-100 rounded-md border border-darkPop">Omniverse</span>
-            <span class="px-2 py-0.5 bg-rose-100 rounded-md border border-darkPop">Robot Learning</span>
+            <span class="px-2 py-0.5 bg-indigo-100 rounded-md border border-darkPop">SimReady</span>
+            <span class="px-2 py-0.5 bg-rose-100 rounded-md border border-darkPop">VR 텔레오퍼레이션</span>
+            <span class="px-2 py-0.5 bg-yellow-100 rounded-md border border-darkPop">SysID</span>
           </div>
         </div>
 
@@ -592,16 +962,22 @@
               </div>
               <h3 class="text-sm font-extrabold text-darkPop">Xiilab (씨이랩)</h3>
             </div>
-            <a href="https://www.linkedin.com/in/henry-s-8a1b7b152/" target="_blank" class="p-1 rounded-lg border border-darkPop bg-slate-100 hover:bg-slate-200 text-darkPop">
+            <a href="https://youtu.be/WrpE6T8RTzY" target="_blank" rel="noopener noreferrer" class="p-1 rounded-lg border border-darkPop bg-slate-100 hover:bg-slate-200 text-darkPop">
               <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
             </a>
           </div>
           <p class="text-xs font-bold text-slate-700 mb-1">
-            Graphics Team Lead (합성 데이터 & 디지털 트윈)
+            Graphics Team Lead (합성 데이터 & 디지털 트윈) · 2021.11 – 2023.07
           </p>
           <p class="text-xs text-slate-600 leading-relaxed mb-2">
-            3D 그래픽스 기반 합성 데이터(Synthetic Data) 생성 파이프라인 총괄, AI Hub 과제 리딩 및 NVIDIA PLM Conference 2023 연사 발표
+            개발자 6명·아티스트 3명 팀 총괄, 3D 그래픽스 기반 합성 데이터 파이프라인 구축
           </p>
+          <ul class="text-[11px] text-slate-600 leading-relaxed mb-2 space-y-0.5">
+            <li>• <b class="text-darkPop">삼성DX</b> NVIDIA Omniverse / USD 기반 대규모 공장 디지털 트윈</li>
+            <li>• <b class="text-darkPop">국방과학연구소</b> Unity HDRP 초실사 합성 데이터, 가상 LiDAR·적외선(IR) 시뮬레이션</li>
+            <li>• <b class="text-darkPop">네이버랩스</b> 배송로봇 비도로 운행 데이터셋(AI Hub 공개)</li>
+            <li>• <b class="text-darkPop">NVIDIA PLM 2023</b> 「Omniverse 기반 개방형 디지털 트윈 구축 전략」 발표</li>
+          </ul>
           <div class="flex flex-wrap gap-1 text-[10px] font-bold">
             <span class="px-2 py-0.5 bg-emerald-100 rounded-md border border-darkPop">Synthetic Data</span>
             <span class="px-2 py-0.5 bg-purple-100 rounded-md border border-darkPop">NVIDIA Omniverse</span>
@@ -628,15 +1004,15 @@
             </span>
           </div>
           <p class="text-xs font-bold text-slate-700 mb-1">
-            Senior Research Engineer
+            Senior Research Engineer · 2021.04 – 2021.11
           </p>
           <p class="text-xs text-slate-600 leading-relaxed mb-2">
-            VR/XR 인터랙티브 시뮬레이션 솔루션 개발 및 다중 사용자 실감형 소프트웨어 연구개발
+            팀원 4명 리드, 3D 깊이 센서(Kinect, Orbbec, LiDAR) 기반 교육용 인터랙티브 콘텐츠 개발
           </p>
           <div class="flex flex-wrap gap-1 text-[10px] font-bold">
-            <span class="px-2 py-0.5 bg-indigo-100 rounded-md border border-darkPop">VR / XR</span>
-            <span class="px-2 py-0.5 bg-pink-100 rounded-md border border-darkPop">실감형 시뮬레이션</span>
-            <span class="px-2 py-0.5 bg-emerald-100 rounded-md border border-darkPop">인터랙티브 엔진</span>
+            <span class="px-2 py-0.5 bg-indigo-100 rounded-md border border-darkPop">3D 깊이 센서</span>
+            <span class="px-2 py-0.5 bg-pink-100 rounded-md border border-darkPop">인터랙티브 콘텐츠</span>
+            <span class="px-2 py-0.5 bg-emerald-100 rounded-md border border-darkPop">팀 리드</span>
           </div>
         </div>
 
@@ -659,19 +1035,114 @@
             </span>
           </div>
           <p class="text-xs font-bold text-slate-700 mb-1">
-            Machine Vision Software Engineer
+            Machine Vision Software Engineer · 2019.06 – 2020.08
           </p>
           <p class="text-xs text-slate-600 leading-relaxed mb-2">
-            산업용 머신비전 검사 소프트웨어 개발, 영상 처리 알고리즘 최적화 및 스마트 팩토리 설비 연동
+            선로 이탈, 브레이크 패드, 카메라 픽셀 결함 검사 소프트웨어 개발
           </p>
           <div class="flex flex-wrap gap-1 text-[10px] font-bold">
-            <span class="px-2 py-0.5 bg-amber-100 rounded-md border border-darkPop">머신비전 검사 SW</span>
-            <span class="px-2 py-0.5 bg-cyan-100 rounded-md border border-darkPop">영상 처리 알고리즘</span>
-            <span class="px-2 py-0.5 bg-slate-100 rounded-md border border-darkPop">스마트 팩토리</span>
+            <span class="px-2 py-0.5 bg-amber-100 rounded-md border border-darkPop">결함 검사 SW</span>
+            <span class="px-2 py-0.5 bg-cyan-100 rounded-md border border-darkPop">Matrox MIL</span>
+            <span class="px-2 py-0.5 bg-slate-100 rounded-md border border-darkPop">OpenCV</span>
           </div>
         </div>
 
         <!-- ==================== 2. 교육 및 강의 경력 ==================== -->
+
+        <!-- Education 0: 팀스파르타 -->
+        <div class="career-item career-education pop-card bg-white border-2 border-darkPop shadow-pop rounded-2xl p-3.5 relative">
+          <div class="flex items-start justify-between gap-2 mb-1">
+            <div>
+              <div class="flex items-center gap-1.5 mb-0.5">
+                <span class="text-[10px] font-extrabold px-2 py-0.5 rounded-full bg-mint text-white border border-darkPop shadow-pop-sm">
+                  CURRENT
+                </span>
+                <span class="text-[10px] font-bold px-1.5 py-0.5 rounded bg-emerald-50 text-emerald-800 border border-emerald-200">
+                  오프라인 부트캠프
+                </span>
+              </div>
+              <h3 class="text-sm font-extrabold text-darkPop">팀스파르타 (KANT AI 캠퍼스)</h3>
+            </div>
+            <span class="p-1 rounded-lg border border-darkPop bg-slate-50 text-slate-400">
+              <i data-lucide="graduation-cap" class="w-3.5 h-3.5"></i>
+            </span>
+          </div>
+          <p class="text-xs font-bold text-bubble mb-1">
+            Physical AI Robotics Engineer 양성 과정 · 2026.11 – 현재
+          </p>
+          <p class="text-xs text-slate-600 leading-relaxed mb-2">
+            Isaac Sim / Isaac Lab Sim-to-Real(도메인 랜덤화, System ID)과 VLA(ACT, SmolVLA, OpenVLA, GR00T)를 TurtleBot3·OpenMANIPULATOR에 적용, 성공률·작업 시간·실패 복구 같은 현장 지표로 평가
+          </p>
+          <div class="flex flex-wrap gap-1 text-[10px] font-bold">
+            <span class="px-2 py-0.5 bg-sky-100 rounded-md border border-darkPop">Isaac Lab</span>
+            <span class="px-2 py-0.5 bg-yellow-100 rounded-md border border-darkPop">VLA</span>
+            <span class="px-2 py-0.5 bg-rose-100 rounded-md border border-darkPop">Sim-to-Real</span>
+            <span class="px-2 py-0.5 bg-emerald-100 rounded-md border border-darkPop">ROS 2</span>
+          </div>
+        </div>
+
+        <!-- Education 0c: 모두의연구소 VLA LAB -->
+        <div class="career-item career-education pop-card bg-white border-2 border-darkPop shadow-pop rounded-2xl p-3.5 relative">
+          <div class="flex items-start justify-between gap-2 mb-1">
+            <div>
+              <div class="flex items-center gap-1.5 mb-0.5">
+                <span class="text-[10px] font-extrabold px-2 py-0.5 rounded-full bg-mint text-white border border-darkPop shadow-pop-sm">
+                  CURRENT
+                </span>
+                <span class="text-[10px] font-bold px-1.5 py-0.5 rounded bg-emerald-50 text-emerald-800 border border-emerald-200">
+                  랩장 · 1기 · 2기
+                </span>
+              </div>
+              <h3 class="text-sm font-extrabold text-darkPop">모두의연구소 VLA LAB</h3>
+            </div>
+            <span class="p-1 rounded-lg border border-darkPop bg-slate-50 text-slate-400">
+              <i data-lucide="flask-conical" class="w-3.5 h-3.5"></i>
+            </span>
+          </div>
+          <p class="text-xs font-bold text-bubble mb-1">
+            SO-ARM 101 기반 VLA 연구 모임 운영 · 2026.08 – 현재
+          </p>
+          <p class="text-xs text-slate-600 leading-relaxed mb-2">
+            1기: ACT·SmolVLA·OpenVLA 논문 세미나와 텔레오퍼레이션 실습. 2기(2026.10 – 2027.01): Isaac Sim에서 검증한 정책을 실물 SO-ARM 101에 올리는 파이프라인을 목표로 16명 운영. 현재 월드 파운데이션 모델(World Foundation Model) 중심으로 랩 개편 중
+          </p>
+          <div class="flex flex-wrap gap-1 text-[10px] font-bold">
+            <span class="px-2 py-0.5 bg-sky-100 rounded-md border border-darkPop">VLA</span>
+            <span class="px-2 py-0.5 bg-yellow-100 rounded-md border border-darkPop">SO-ARM 101</span>
+            <span class="px-2 py-0.5 bg-rose-100 rounded-md border border-darkPop">Sim-to-Real</span>
+            <span class="px-2 py-0.5 bg-purple-100 rounded-md border border-darkPop">World Foundation Model</span>
+          </div>
+        </div>
+
+        <!-- Education 0b: 한양대학교 -->
+        <div class="career-item career-education pop-card bg-white border-2 border-darkPop shadow-pop rounded-2xl p-3.5 relative">
+          <div class="flex items-start justify-between gap-2 mb-1">
+            <div>
+              <div class="flex items-center gap-1.5 mb-0.5">
+                <span class="text-[10px] font-extrabold px-2 py-0.5 rounded-full bg-sunshine text-darkPop border border-darkPop shadow-pop-sm">
+                  2026.12 예정
+                </span>
+                <span class="text-[10px] font-bold px-1.5 py-0.5 rounded bg-emerald-50 text-emerald-800 border border-emerald-200">
+                  대학
+                </span>
+              </div>
+              <h3 class="text-sm font-extrabold text-darkPop">한양대학교</h3>
+            </div>
+            <span class="p-1 rounded-lg border border-darkPop bg-slate-50 text-slate-400">
+              <i data-lucide="graduation-cap" class="w-3.5 h-3.5"></i>
+            </span>
+          </div>
+          <p class="text-xs font-bold text-bubble mb-1">
+            MuJoCo 강화학습 프로젝트 과정
+          </p>
+          <p class="text-xs text-slate-600 leading-relaxed mb-2">
+            구글 코랩 기반 MuJoCo 물리 엔진을 이용한 강화학습, 프로젝트 기반 과정
+          </p>
+          <div class="flex flex-wrap gap-1 text-[10px] font-bold">
+            <span class="px-2 py-0.5 bg-sky-100 rounded-md border border-darkPop">MuJoCo</span>
+            <span class="px-2 py-0.5 bg-yellow-100 rounded-md border border-darkPop">강화학습</span>
+            <span class="px-2 py-0.5 bg-rose-100 rounded-md border border-darkPop">Colab</span>
+          </div>
+        </div>
 
         <!-- Education 1: 패스트캠퍼스 -->
         <div class="career-item career-education pop-card bg-white border-2 border-darkPop shadow-pop rounded-2xl p-3.5 relative">
@@ -692,10 +1163,10 @@
             </a>
           </div>
           <p class="text-xs font-bold text-bubble mb-1">
-            Physical AI 로봇 개발을 위한 디지털 트윈 구축 (w. NVIDIA Omniverse)
+            Physical AI 로봇 개발을 위한 디지털 트윈 구축 (w. NVIDIA Omniverse) · 2026.10 – 현재
           </p>
           <p class="text-xs text-slate-600 leading-relaxed mb-2">
-            NVIDIA Omniverse 기반 피지컬 AI 로봇 환경 구성 및 산업 디지털 트윈 파이프라인 온라인 강의
+            커리큘럼 기획·교안·촬영 담당. Isaac Sim, OpenUSD 장면 구조, SimReady 에셋, 물리 재질, Collision Filtering, SO-ARM 디지털 트윈(URDF → USD Articulation, Joint Drive 튜닝), 텔레오퍼레이션 데이터 기록
           </p>
           <div class="flex flex-wrap gap-1 text-[10px] font-bold">
             <span class="px-2 py-0.5 bg-rose-100 rounded-md border border-darkPop">NVIDIA Omniverse</span>
@@ -723,10 +1194,10 @@
             </span>
           </div>
           <p class="text-xs font-bold text-bubble mb-1">
-            생성형 AI를 활용한 산업 디지털 트윈 XR 시뮬레이션 제작 과정
+            생성형 AI를 활용한 산업 디지털 트윈 XR 시뮬레이션 제작 과정 · 2026.09
           </p>
           <p class="text-xs text-slate-600 leading-relaxed mb-2">
-            판교 가상융합기술 캠퍼스 재직자 대상 생성형 AI 접목 산업 시뮬레이션 및 XR 인터랙션 실습 지도
+            판교 재직자 약 20명 대상, 생성형 AI 도구를 접목한 산업 시뮬레이션 설계와 XR 인터랙션 실습 지도
           </p>
           <div class="flex flex-wrap gap-1 text-[10px] font-bold">
             <span class="px-2 py-0.5 bg-indigo-100 rounded-md border border-darkPop">판교 허브</span>
@@ -744,24 +1215,24 @@
                   KDT 전담 강사
                 </span>
                 <span class="text-[10px] font-bold px-1.5 py-0.5 rounded bg-pink-50 text-pink-700 border border-pink-200">
-                  취업률 85% · 평점 4.6
+                  7개 기수 · 평점 4.6
                 </span>
               </div>
               <h3 class="text-sm font-extrabold text-darkPop">코드랩아카데미 (CodeLab Academy)</h3>
             </div>
-            <a href="https://www.linkedin.com/in/henry-s-8a1b7b152/" target="_blank" class="p-1 rounded-lg border border-darkPop bg-slate-100 hover:bg-slate-200 text-darkPop">
+            <a href="https://www.youtube.com/watch?v=Io934bWutqM" target="_blank" rel="noopener noreferrer" class="p-1 rounded-lg border border-darkPop bg-slate-100 hover:bg-slate-200 text-darkPop">
               <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
             </a>
           </div>
           <p class="text-xs font-bold text-bubble mb-1">
-            로보틱스 설계를 통한 스마트제조 가상공장 구현
+            로보틱스 설계를 통한 스마트제조 가상공장 구현 · 2024.04 – 2026.05
           </p>
           <p class="text-xs text-slate-600 leading-relaxed mb-2">
-            PLC(MELSEC) 및 협동로봇 연동 스마트제조 가상공장 구축 전담 강의 및 최종 프로젝트 멘토링
+            로봇 설계, PLC 연동 로보틱스 시뮬레이션, 가상공장 구축 전담 강의. 누적 수강생 약 200명, 최종 프로젝트 25팀 멘토링
           </p>
           <div class="flex flex-wrap gap-1 text-[10px] font-bold">
-            <span class="px-2 py-0.5 bg-blue-100 rounded-md border border-darkPop">MELSEC PLC</span>
-            <span class="px-2 py-0.5 bg-emerald-100 rounded-md border border-darkPop">Universal Robots</span>
+            <span class="px-2 py-0.5 bg-blue-100 rounded-md border border-darkPop">PLC 연동</span>
+            <span class="px-2 py-0.5 bg-emerald-100 rounded-md border border-darkPop">로봇 설계</span>
             <span class="px-2 py-0.5 bg-purple-100 rounded-md border border-darkPop">가상공장 구축</span>
           </div>
         </div>
@@ -785,15 +1256,45 @@
             </span>
           </div>
           <p class="text-xs font-bold text-bubble mb-1">
-            Unity 기초부터 C# 스크립팅, 실무형 3D 시뮬레이션 제작
+            Unity 기초부터 C# 스크립팅, 실무형 3D 시뮬레이션 제작 · 2024.03 – 2024.06
           </p>
           <p class="text-xs text-slate-600 leading-relaxed mb-2">
-            Unity 엔진 핵심 코어, 3D 물리 인터랙션 구현 및 실무형 시뮬레이션 제작 실습 출강
+            Unity 기초, C# 스크립팅, 실무형 3D 시뮬레이션 제작 전담 강의 (수강생 약 20명)
           </p>
           <div class="flex flex-wrap gap-1 text-[10px] font-bold">
             <span class="px-2 py-0.5 bg-emerald-100 rounded-md border border-darkPop">Unity 3D Engine</span>
             <span class="px-2 py-0.5 bg-yellow-100 rounded-md border border-darkPop">C# Scripting</span>
             <span class="px-2 py-0.5 bg-slate-100 rounded-md border border-darkPop">3D 시뮬레이션</span>
+          </div>
+        </div>
+
+        <!-- Education 4b: 충남인력개발원 -->
+        <div class="career-item career-education pop-card bg-white border-2 border-darkPop shadow-pop rounded-2xl p-3.5 relative">
+          <div class="flex items-start justify-between gap-2 mb-1">
+            <div>
+              <div class="flex items-center gap-1.5 mb-0.5">
+                <span class="text-[10px] font-extrabold px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-900 border border-darkPop shadow-pop-sm">
+                  단기 출강
+                </span>
+                <span class="text-[10px] font-bold px-1.5 py-0.5 rounded bg-emerald-50 text-emerald-800 border border-emerald-200">
+                  Unity 과정
+                </span>
+              </div>
+              <h3 class="text-sm font-extrabold text-darkPop">충남인력개발원</h3>
+            </div>
+            <span class="p-1 rounded-lg border border-darkPop bg-slate-50 text-slate-400">
+              <i data-lucide="graduation-cap" class="w-3.5 h-3.5"></i>
+            </span>
+          </div>
+          <p class="text-xs font-bold text-bubble mb-1">
+            Unity 3D 시뮬레이션 단기 과정 · 2024 (약 1개월)
+          </p>
+          <p class="text-xs text-slate-600 leading-relaxed mb-2">
+            Unity·C# 기반 3D 시뮬레이션 제작 강의 (1기, 수강생 약 20명)
+          </p>
+          <div class="flex flex-wrap gap-1 text-[10px] font-bold">
+            <span class="px-2 py-0.5 bg-emerald-100 rounded-md border border-darkPop">Unity 3D Engine</span>
+            <span class="px-2 py-0.5 bg-yellow-100 rounded-md border border-darkPop">C# Scripting</span>
           </div>
         </div>
 
@@ -816,10 +1317,10 @@
             </span>
           </div>
           <p class="text-xs font-bold text-bubble mb-1">
-            NCA 1기 Unity 기반 XR 실감형 시뮬레이션 과정
+            NCA 1기 Unity 기반 XR 실감형 시뮬레이션 과정 · 2023.11 – 2023.12
           </p>
           <p class="text-xs text-slate-600 leading-relaxed mb-2">
-            미래 융복합 콘텐츠 창작자 대상 XR(VR/AR/MR) 인터랙티브 콘텐츠 제작 기법 및 실감형 시뮬레이션 실습
+            XR(VR/AR/MR) 인터랙티브 콘텐츠 제작과 실감형 시뮬레이션 실습 (수강생 약 20명)
           </p>
           <div class="flex flex-wrap gap-1 text-[10px] font-bold">
             <span class="px-2 py-0.5 bg-purple-100 rounded-md border border-darkPop">XR(VR/AR/MR)</span>
@@ -847,10 +1348,10 @@
             </span>
           </div>
           <p class="text-xs font-bold text-bubble mb-1">
-            유니티 부트캠프 심화 및 포트폴리오 코칭
+            유니티 부트캠프 심화 및 포트폴리오 코칭 · 2023.08 – 2024.01
           </p>
           <p class="text-xs text-slate-600 leading-relaxed mb-2">
-            Unity 3D 엔진 기본·심화 과정 전담 강의 및 실무 프로젝트 포트폴리오 완성 팀 코칭
+            Unity 3D 기본·심화 전담 강의와 포트폴리오 팀 프로젝트 코칭 (2개 기수, 수강생 약 40명)
           </p>
           <div class="flex flex-wrap gap-1 text-[10px] font-bold">
             <span class="px-2 py-0.5 bg-amber-100 rounded-md border border-darkPop">Unity 심화</span>
@@ -870,7 +1371,7 @@
       <div class="bg-gradient-to-br from-white via-creamy to-sunshine/20 border-2 border-darkPop shadow-pop rounded-2xl p-4">
         <div class="flex items-center justify-between mb-2">
           <div class="flex items-center gap-1.5">
-            <span class="text-base">💡</span>
+            <i data-lucide="lightbulb" class="w-4 h-4 inline-block align-[-3px]"></i>
             <h2 class="text-xs font-black text-darkPop uppercase tracking-wider font-mono">TECH & AI INSIGHTS</h2>
           </div>
           <span class="text-[10px] font-black px-2 py-0.5 rounded-full bg-sunshine border border-darkPop text-darkPop shadow-pop-sm">
@@ -1049,12 +1550,11 @@
             </div>
           </div>
 
-        </div>
 
         <!-- Engineer's Reflection Note -->
-        <div class="p-3 rounded-xl bg-sunshine/25 border border-darkPop">
+        <div class="p-3 rounded-xl bg-yellow-50 border border-darkPop">
           <div class="flex items-center gap-1.5 mb-1 text-darkPop font-extrabold text-xs">
-            <span>✍️</span>
+            <i data-lucide="pen-line" class="w-3.5 h-3.5 inline-block align-[-3px]"></i>
             <span>Henry's Note: 엔지니어로서의 고찰</span>
           </div>
           <p class="text-[11px] text-slate-700 leading-relaxed font-medium">
@@ -1088,7 +1588,7 @@
       <!-- Next Article Coming Soon Teaser -->
       <div class="p-3 rounded-2xl border-2 border-dashed border-darkPop/40 bg-white/60 text-center">
         <span class="text-xs font-bold text-slate-500 block mb-0.5">
-          🔜 다음 연재 예고
+          <i data-lucide="arrow-right" class="w-3.5 h-3.5 inline-block align-[-3px]"></i> 다음 연재 예고
         </span>
         <p class="text-[11px] text-slate-600 font-medium">
           Physical AI 시대, 산업용 로봇과 제조 현장 일자리의 패러다임 변화 (작성 중)
@@ -1102,7 +1602,7 @@
       <!-- Write Form -->
       <div class="bg-white border-2 border-darkPop shadow-pop rounded-2xl p-4">
         <h3 class="text-sm font-extrabold text-darkPop mb-1 flex items-center gap-1.5">
-          <span>💌</span> Henry에게 한마디 남겨주세요!
+          <i data-lucide="message-square" class="w-3.5 h-3.5 inline-block align-[-3px]"></i> Henry에게 한마디 남겨주세요!
         </h3>
         <p class="text-xs text-slate-500 mb-3">응원이나 질문, 협업 제안 무엇이든 환영합니다 :)</p>
 
@@ -1127,7 +1627,7 @@
           <textarea id="guestMsg" required rows="2" placeholder="따뜻한 한마디를 적어주세요!" class="w-full px-3 py-2 text-xs rounded-xl border-2 border-darkPop bg-slate-50 focus:bg-white focus:outline-none shadow-pop-sm font-medium resize-none"></textarea>
 
           <button type="submit" class="pop-card w-full py-2.5 bg-mint text-white font-extrabold text-xs rounded-xl border-2 border-darkPop shadow-pop hover:bg-emerald-500 flex items-center justify-center gap-1.5">
-            <span>포스트잇 붙이기 📌</span>
+            <span>포스트잇 붙이기</span>
           </button>
         </form>
       </div>
@@ -1136,7 +1636,7 @@
       <div>
         <div class="flex items-center justify-between mb-2">
           <h4 class="text-xs font-bold text-slate-600 flex items-center gap-1">
-            <span>📌</span> 방명록 보드
+            <i data-lucide="pin" class="w-3.5 h-3.5 inline-block align-[-3px]"></i> 방명록 보드
           </h4>
           
           <!-- Admin Authentication Controls -->
@@ -1177,7 +1677,7 @@
     <!-- Floating Quick Actions (Mobile-First Bar) -->
     <aside class="fixed bottom-4 left-1/2 -translate-x-1/2 w-[92%] max-w-sm bg-white border-2 border-darkPop shadow-pop-lg rounded-full py-2 px-3 flex items-center justify-between z-40">
       <div class="flex items-center gap-2 pl-2">
-        <span class="text-sm animate-wiggle">⚡</span>
+        <span class="text-sm text-bubble"><i data-lucide="zap" class="w-3.5 h-3.5 inline-block align-[-3px]"></i></span>
         <span class="text-xs font-extrabold text-darkPop">Henry Shin 명함</span>
       </div>
       <div class="flex items-center gap-1.5">
@@ -1202,7 +1702,7 @@
       </button>
 
       <span class="inline-block px-3 py-0.5 bg-sunshine border-2 border-darkPop rounded-full text-xs font-extrabold text-darkPop shadow-pop-sm mb-3">
-        SCAN ME! 📱
+        SCAN ME
       </span>
       
       <!-- QR Canvas -->
